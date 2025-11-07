@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ClinicalDocument xmlns="urn:hl7-org:v3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 ../schemas/infrastructure/cda/CDA.xsd">
+  <realmCode code="US"/>
+  <typeId root="2.16.840.1.113883.1.3" extension="POCD_HD000040"/>
+  <templateId root="2.16.840.1.113883.10.20.22.1.2"/>
+  <templateId root="2.16.840.1.113883.10.20.22.1.1"/>
+  <id root="2.16.840.1.113883.19.5.99999.1" extension="ae4a614b-4d0b-428b-be51-28020e4f67ea"/>
+  <code code="34133-9" codeSystem="2.16.840.1.113883.6.1" displayName="Summarization of episode note"/>
+  <title>CCD Document</title>
+  <effectiveTime value="20251002202415"/>
+  <confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25"/>
+  <languageCode code="en-US"/>
+  <recordTarget>
+    <patientRole>
+      <id root="2.16.840.1.113883.19.5.99999.2" extension="P68DEDF6F00B9B"/>
+      <addr>
+        <streetAddressLine>123 Main St</streetAddressLine>
+      </addr>
+      <telecom value="tel:+233-200-000-000"/>
+      <patient>
+        <name>
+          <given>John</given>
+          <family>Doe</family>
+        </name>
+        <administrativeGenderCode code="M" codeSystem="2.16.840.1.113883.5.1"/>
+        <birthTime value="19750215"/>
+      </patient>
+    </patientRole>
+  </recordTarget>
+  <author>
+    <time value="20251002202415"/>
+    <assignedAuthor>
+      <id extension="A1"/>
+      <assignedPerson>
+        <name>
+          <given>Alice</given>
+        </name>
+      </assignedPerson>
+    </assignedAuthor>
+  </author>
+  <custodian>
+    <assignedCustodian>
+      <representedCustodianOrganization>
+        <id/>
+        <name>MedSov Hospital</name>
+      </representedCustodianOrganization>
+    </assignedCustodian>
+  </custodian>
+  <legalAuthenticator>
+    <time value="20251002202415"/>
+    <signatureCode code="S"/>
+    <assignedEntity>
+      <id/>
+      <assignedPerson>
+        <name>
+          <given>Bob</given>
+        </name>
+      </assignedPerson>
+    </assignedEntity>
+  </legalAuthenticator>
+  <documentationOf>
+    <serviceEvent classCode="PCPR">
+      <effectiveTime>
+        <low value="20251002202415"/>
+        <high value="20251002202415"/>
+      </effectiveTime>
+      <performer typeCode="PRF">
+        <assignedEntity>
+          <id/>
+          <assignedPerson>
+            <name>
+              <given>Alice</given>
+            </name>
+          </assignedPerson>
+        </assignedEntity>
+      </performer>
+    </serviceEvent>
+  </documentationOf>
+  <component>
+    <structuredBody>
+      <component xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+        <section xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+          <code code="11450-4" codeSystem="2.16.840.1.113883.6.1" displayName="Problem List"/>
+          <title>Problems</title>
+          <text>
+            <list>
+              <item>
+                <content ID="hypertension-1">Hypertension</content>
+              </item>
+            </list>
+          </text>
+          <entry xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+            <observation xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" classCode="OBS" moodCode="EVN">
+              <code code="38341003" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Hypertension"/>
+              <text>
+                <reference value="#hypertension-1"/>
+              </text>
+              <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="ST">High blood pressure</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="48765-2" codeSystem="2.16.840.1.113883.6.1" displayName="Allergies"/>
+          <title>Allergies</title>
+          <text>
+            <paragraph>No known Allergies.</paragraph>
+          </text>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="10160-0" codeSystem="2.16.840.1.113883.6.1" displayName="Medication List"/>
+          <title>Medications</title>
+          <text>
+            <paragraph>No known Medications.</paragraph>
+          </text>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="47519-4" codeSystem="2.16.840.1.113883.6.1" displayName="History of Procedures"/>
+          <title>Procedures</title>
+          <text>
+            <paragraph>No known Procedures.</paragraph>
+          </text>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="30954-2" codeSystem="2.16.840.1.113883.6.1" displayName="Results"/>
+          <title>Results</title>
+          <text>
+            <paragraph>No known Results.</paragraph>
+          </text>
+        </section>
+      </component>
+      <component xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+        <section xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+          <code code="46240-8" codeSystem="2.16.840.1.113883.6.1" displayName="Encounters"/>
+          <title>Encounters</title>
+          <text>
+            <list>
+              <item>
+                <content ID="outpatient-visit-1">Outpatient visit</content>
+              </item>
+            </list>
+          </text>
+          <entry xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+            <observation xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" classCode="OBS" moodCode="EVN">
+              <code code="185349003" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Outpatient visit"/>
+              <text>
+                <reference value="#outpatient-visit-1"/>
+              </text>
+              <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="ST">Routine checkup</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+        <section xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+          <code code="8716-3" codeSystem="2.16.840.1.113883.6.1" displayName="Vital Signs"/>
+          <title>Vital Signs</title>
+          <text>
+            <list>
+              <item>
+                <content ID="systolic-blood-pressure-1">Systolic blood pressure</content>
+              </item>
+              <item>
+                <content ID="diastolic-blood-pressure-2">Diastolic blood pressure</content>
+              </item>
+            </list>
+          </text>
+          <entry xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+            <observation xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" classCode="OBS" moodCode="EVN">
+              <code code="8480-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Systolic blood pressure"/>
+              <text>
+                <reference value="#systolic-blood-pressure-1"/>
+              </text>
+              <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="PQ" value="120" unit="mmHg"/>
+            </observation>
+          </entry>
+          <entry xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+            <observation xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" classCode="OBS" moodCode="EVN">
+              <code code="8462-4" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Diastolic blood pressure"/>
+              <text>
+                <reference value="#diastolic-blood-pressure-2"/>
+              </text>
+              <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="PQ" value="80" unit="mmHg"/>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="18776-5" codeSystem="2.16.840.1.113883.6.1" displayName="Plan of Care"/>
+          <title>Plan of Care</title>
+          <text>
+            <paragraph>No known Plan of Care.</paragraph>
+          </text>
+        </section>
+      </component>
+    <component><section><code code="VENDOR_EXT" codeSystem="2.16.840.1.113883.5.4" displayName="Vendor Extensions"/><title>Vendor Extensions</title><text><list><item>hospitalName: MedSov General</item></list></text></section></component></structuredBody>
+  </component>
+</ClinicalDocument>

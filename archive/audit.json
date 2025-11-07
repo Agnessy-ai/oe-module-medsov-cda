@@ -1,0 +1,196 @@
+{
+    "validation_errors": {
+        "docId": "9c0bd258-8cfd-4f1f-9817-7892b133a113",
+        "errors": [
+            {
+                "level": 2,
+                "code": 1871,
+                "message": "Element '{urn:hl7-org:v3}text': This element is not expected. Expected is one of ( {urn:hl7-org:v3}realmCode, {urn:hl7-org:v3}typeId, {urn:hl7-org:v3}templateId, {urn:hl7-org:v3}id, {urn:hl7-org:v3}code ).",
+                "file": "file:\/C:\/xampp\/htdocs\/openemr\/interface\/modules\/custom_modules\/oe-module-medsov-cda\/test\/",
+                "line": 94,
+                "column": 0
+            }
+        ],
+        "phase": "post-generate",
+        "time": "20250926181558"
+    },
+    "ffe8f864-29ef-4e66-b9fe-33fcf7bda110": {
+        "action": "archive",
+        "file": "C:\\xampp\\htdocs\\openemr\\interface\\modules\\custom_modules\\oe-module-medsov-cda\\test\/..\/archive\\ffe8f864-29ef-4e66-b9fe-33fcf7bda110.xml",
+        "patientId": "P100",
+        "timestamp": "20250926182121"
+    },
+    "duplicate_rejected": {
+        "patientId": "P100",
+        "timestamp": "20250926185134",
+        "reason": "Duplicate CDA document for patientId"
+    },
+    "439c6fb9-43f6-4d8f-8225-6a4b61b1abb0": {
+        "action": "archive",
+        "file": "C:\\xampp\\htdocs\\openemr\\interface\\modules\\custom_modules\\oe-module-medsov-cda\\test\/..\/archive\\439c6fb9-43f6-4d8f-8225-6a4b61b1abb0.xml",
+        "patientId": "P100",
+        "timestamp": "20250926185103"
+    },
+    "bc329f0f-4e7b-4f19-b599-6710e801d2e2": {
+        "action": "archive",
+        "file": "C:\\xampp\\htdocs\\openemr\\interface\\modules\\custom_modules\\oe-module-medsov-cda\\test\/..\/archive\\bc329f0f-4e7b-4f19-b599-6710e801d2e2.xml",
+        "patientId": "P68d6c4fa4ab69",
+        "timestamp": "20250926185314"
+    },
+    "14daa3a9-b9de-4ac4-8200-d99e2b6b089f": {
+        "action": "archive",
+        "file": "C:\\xampp\\htdocs\\openemr\\interface\\modules\\custom_modules\\oe-module-medsov-cda\\test\/..\/archive\\14daa3a9-b9de-4ac4-8200-d99e2b6b089f.xml",
+        "patientId": "P68D6C64D2E075",
+        "timestamp": "20250926185853"
+    },
+    "b0f4b48d-2ca2-47ac-b240-d9a6cdace7cf": {
+        "action": "archive",
+        "file": "C:\\xampp\\htdocs\\openemr\\interface\\modules\\custom_modules\\oe-module-medsov-cda\\test\/..\/archive\\b0f4b48d-2ca2-47ac-b240-d9a6cdace7cf.xml",
+        "patientId": "P68D6C72ACC548",
+        "timestamp": "20250926190234"
+    },
+    "3eaf34c5-1a23-4c6f-8e73-1bbc11a7c86b": {
+        "action": "archive",
+        "file": "C:\\xampp\\htdocs\\openemr\\interface\\modules\\custom_modules\\oe-module-medsov-cda\\test\/..\/archive\\3eaf34c5-1a23-4c6f-8e73-1bbc11a7c86b.xml",
+        "patientId": "P68D6C7478D90A",
+        "timestamp": "20250926190303"
+    },
+    "3909c96d-eca4-4416-ae3a-e4055b28f173": {
+        "action": "archive",
+        "file": "C:\\xampp\\htdocs\\openemr\\interface\\modules\\custom_modules\\oe-module-medsov-cda\\test\/..\/archive\\3909c96d-eca4-4416-ae3a-e4055b28f173.xml",
+        "patientId": "P68D6C7496774C",
+        "timestamp": "20250926190305"
+    },
+    "381db938-570d-4ea7-9157-1427f6518950": {
+        "action": "archive",
+        "file": "C:\\xampp\\htdocs\\openemr\\interface\\modules\\custom_modules\\oe-module-medsov-cda\\test\/..\/archive\\381db938-570d-4ea7-9157-1427f6518950.xml",
+        "patientId": "P68D6C74AE0818",
+        "timestamp": "20250926190306"
+    },
+    "4fc695a2-4a03-4ad0-bc23-c79b34cd1aff": {
+        "action": "archive",
+        "file": "C:\\xampp\\htdocs\\openemr\\interface\\modules\\custom_modules\\oe-module-medsov-cda\\test\/..\/archive\\4fc695a2-4a03-4ad0-bc23-c79b34cd1aff.xml",
+        "patientId": "P68D6C74C25C72",
+        "timestamp": "20250926190308"
+    },
+    "ebafd5c7-4771-4c51-9c1f-871e8ea58775": {
+        "action": "archive",
+        "file": "C:\\xampp\\htdocs\\openemr\\interface\\modules\\custom_modules\\oe-module-medsov-cda\\test\/..\/archive\\ebafd5c7-4771-4c51-9c1f-871e8ea58775.xml",
+        "patientId": "P68D6D59D40DFA",
+        "timestamp": "20250926200413"
+    },
+    "8479bd95-7066-4c25-9506-8dfa9b6dd73b": {
+        "action": "archive",
+        "file": "C:\\xampp\\htdocs\\openemr\\interface\\modules\\custom_modules\\oe-module-medsov-cda\\test\/..\/archive\\8479bd95-7066-4c25-9506-8dfa9b6dd73b.xml",
+        "patientId": "P68D831C389434",
+        "timestamp": "20250927204939"
+    },
+    "3b7b84eb-5ea0-4372-be8f-17d812f92085": {
+        "action": "archive",
+        "file": "C:\\xampp\\htdocs\\openemr\\interface\\modules\\custom_modules\\oe-module-medsov-cda\\test\/..\/archive\\3b7b84eb-5ea0-4372-be8f-17d812f92085.xml",
+        "patientId": "P68D83761A1EBD",
+        "timestamp": "20250927211337"
+    },
+    "38251746-99c0-47c2-a8f9-9a3444a66678": {
+        "action": "archive",
+        "file": "C:\\xampp\\htdocs\\openemr\\interface\\modules\\custom_modules\\oe-module-medsov-cda\\test\/..\/archive\\38251746-99c0-47c2-a8f9-9a3444a66678.xml",
+        "patientId": "P68D838BA33081",
+        "timestamp": "20250927211922"
+    },
+    "94555642-ead7-4878-b81b-3581dabeff5d": {
+        "action": "archive",
+        "file": "C:\\xampp\\htdocs\\openemr\\interface\\modules\\custom_modules\\oe-module-medsov-cda\\test\/..\/archive\\94555642-ead7-4878-b81b-3581dabeff5d.xml",
+        "patientId": "P68D838BC11669",
+        "timestamp": "20250927211924"
+    },
+    "9e2c6707-0df7-4944-8e31-18d9be6276f7": {
+        "action": "archive",
+        "file": "C:\\xampp\\htdocs\\openemr\\interface\\modules\\custom_modules\\oe-module-medsov-cda\\test\/..\/archive\\9e2c6707-0df7-4944-8e31-18d9be6276f7.xml",
+        "patientId": "P68D838BDAABE4",
+        "timestamp": "20250927211925"
+    },
+    "9b14b539-fdb7-46a5-8b7b-d87d42563cba": {
+        "action": "archive",
+        "file": "C:\\xampp\\htdocs\\openemr\\interface\\modules\\custom_modules\\oe-module-medsov-cda\\test\/..\/archive\\9b14b539-fdb7-46a5-8b7b-d87d42563cba.xml",
+        "patientId": "P68D838BF0682F",
+        "timestamp": "20250927211927"
+    },
+    "1e43dc7d-1fd1-4aae-8f1c-96c4db91a056": {
+        "action": "archive",
+        "file": "C:\\xampp\\htdocs\\openemr\\interface\\modules\\custom_modules\\oe-module-medsov-cda\\test\/..\/archive\\1e43dc7d-1fd1-4aae-8f1c-96c4db91a056.xml",
+        "patientId": "P68D838C052A01",
+        "timestamp": "20250927211928"
+    },
+    "7ff2880d-4728-4952-a5f1-c47e98f64637": {
+        "action": "archive",
+        "file": "C:\\xampp\\htdocs\\openemr\\interface\\modules\\custom_modules\\oe-module-medsov-cda\\test\/..\/archive\\7ff2880d-4728-4952-a5f1-c47e98f64637.xml",
+        "patientId": "P68D838C1835C0",
+        "timestamp": "20250927211929"
+    },
+    "874a10d5-3603-4ccf-aefd-cd1ca9ad3007": {
+        "action": "archive",
+        "file": "C:\\xampp\\htdocs\\openemr\\interface\\modules\\custom_modules\\oe-module-medsov-cda\\test\/..\/archive\\874a10d5-3603-4ccf-aefd-cd1ca9ad3007.xml",
+        "patientId": "P68D83902436DC",
+        "timestamp": "20250927212034"
+    },
+    "98bf0bab-d549-4f83-bada-f551c4ab0e1a": {
+        "action": "archive",
+        "file": "C:\\xampp\\htdocs\\openemr\\interface\\modules\\custom_modules\\oe-module-medsov-cda\\test\/..\/archive\\98bf0bab-d549-4f83-bada-f551c4ab0e1a.xml",
+        "patientId": "P68D8394DE80C8",
+        "timestamp": "20250927212150"
+    },
+    "817b608c-a672-4263-a9be-ce3c8a6c116f": {
+        "action": "archive",
+        "file": "C:\\xampp\\htdocs\\openemr\\interface\\modules\\custom_modules\\oe-module-medsov-cda\\test\/..\/archive\\817b608c-a672-4263-a9be-ce3c8a6c116f.xml",
+        "patientId": "P68D8394ED78D3",
+        "timestamp": "20250927212150"
+    },
+    "6c366e21-a68b-41f3-b4a6-fcf6238e9b12": {
+        "action": "archive",
+        "file": "C:\\xampp\\htdocs\\openemr\\interface\\modules\\custom_modules\\oe-module-medsov-cda\\test\/..\/archive\\6c366e21-a68b-41f3-b4a6-fcf6238e9b12.xml",
+        "patientId": "P68D839500C362",
+        "timestamp": "20250927212152"
+    },
+    "ffd198fa-42e6-4fef-935c-2294e54f8493": {
+        "action": "archive",
+        "file": "C:\\xampp\\htdocs\\openemr\\interface\\modules\\custom_modules\\oe-module-medsov-cda\\test\/..\/archive\\ffd198fa-42e6-4fef-935c-2294e54f8493.xml",
+        "patientId": "P68D84036C01CB",
+        "timestamp": "20250927215118"
+    },
+    "5bddf7db-6a0c-43c7-ac68-079d3d108845": {
+        "action": "archive",
+        "file": "C:\\xampp\\htdocs\\openemr\\interface\\modules\\custom_modules\\oe-module-medsov-cda\\test\/..\/archive\\5bddf7db-6a0c-43c7-ac68-079d3d108845.xml",
+        "patientId": "P68D976D1C60B3",
+        "timestamp": "20250928195634"
+    },
+    "77e8995c-aad3-4838-aa0f-682235ad802d": {
+        "action": "archive",
+        "file": "C:\\xampp\\htdocs\\openemr\\interface\\modules\\custom_modules\\oe-module-medsov-cda\\test\/..\/archive\\77e8995c-aad3-4838-aa0f-682235ad802d.xml",
+        "patientId": "P68DA8FD16A9A5",
+        "timestamp": "20250929155529"
+    },
+    "9a161a68-1a57-4053-8f02-1750bf521d8f": {
+        "action": "archive",
+        "file": "C:\\xampp\\htdocs\\openemr\\interface\\modules\\custom_modules\\oe-module-medsov-cda\\test\/..\/archive\\9a161a68-1a57-4053-8f02-1750bf521d8f.xml",
+        "patientId": "P68DAA8DAEA959",
+        "timestamp": "20250929174219"
+    },
+    "a3a2d01c-cc40-4a08-b7ee-1ae7b0bced4d": {
+        "action": "archive",
+        "file": "C:\\xampp\\htdocs\\openemr\\interface\\modules\\custom_modules\\oe-module-medsov-cda\\test\/..\/archive\\a3a2d01c-cc40-4a08-b7ee-1ae7b0bced4d.xml",
+        "patientId": "P68DAE2D05FA2F",
+        "timestamp": "20250929214936"
+    },
+    "ce4d7190-15a3-42db-851b-df737858e2e1": {
+        "action": "archive",
+        "file": "C:\\xampp\\htdocs\\openemr\\interface\\modules\\custom_modules\\oe-module-medsov-cda\\test\/..\/archive\\ce4d7190-15a3-42db-851b-df737858e2e1.xml",
+        "patientId": "P68DECA78441FC",
+        "timestamp": "20251002205448"
+    },
+    "ae4a614b-4d0b-428b-be51-28020e4f67ea": {
+        "action": "archive",
+        "file": "C:\\xampp\\htdocs\\openemr\\interface\\modules\\custom_modules\\oe-module-medsov-cda\\test\/..\/archive\\ae4a614b-4d0b-428b-be51-28020e4f67ea.xml",
+        "patientId": "P68DEDF6F00B9B",
+        "timestamp": "20251002202415"
+    }
+}
